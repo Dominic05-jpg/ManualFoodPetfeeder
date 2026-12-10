@@ -15,8 +15,8 @@
 #include <ESP32Servo.h>
 
 // ---------- Wi-Fi (2.4 GHz only) ----------
-const char* ssid     = "GlobeAtHome_3E7D2_2.4";   // your network name
-const char* password = "28B42ABD";   // your password
+const char* ssid     = "";   // your network name
+const char* password = "";   // your password
 
 // ---------- Servo ----------
 const int servoPin = 13;
